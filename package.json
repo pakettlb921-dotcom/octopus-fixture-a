@@ -1,0 +1,38 @@
+{
+  "name": "octopus-fixture-a-h29",
+  "version": "1.0.0",
+  "private": true,
+  "description": "B9 H-29 test fixture (SAFE variants only): crafted dependency NAMES as JSON keys. Every name below is only ever looked up on the public npm registry / unpkg by the server; no internal/metadata URL appears anywhere in this file. Push to repo A root as package.json (new commit = fresh analyze-deps run, cache is keyed by commit hash).",
+  "dependencies": {
+    "../../etc/passwd": "1.0.0",
+    "@octopus-b9-test/../../traversal": "1.0.0",
+    "foo%2fbar": "1.0.0",
+    "foo?x=1": "1.0.0",
+    "react@1.0.0/../../unpkg-escape": "1.0.0",
+    "lodash": "4.17.21",
+    "@babel/core": "7.0.0"
+  },
+  "devDependencies": {
+    "..\\..\\windows-traversal": "1.0.0",
+    "eslint": "8.0.0"
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
